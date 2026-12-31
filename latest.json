@@ -1,8 +1,8 @@
 {
-    "schema":  1,
-    "applicationId":  "be.yvandebrouwer.notulistmobile",
-    "version":  "1.0.2",
-    "build":  14,
-    "certificateSha256":  "FD3653946C75D1B1E97E23C7F1D99F2160F1506F5264A7954A96855A7317B2B5",
-    "apkSha256":  "22E086D9CF3A2F9C2D03DADC1217C10014F4308D35ACECCBC5CA3DB9A8DCA4FA"
+  "schema": 1,
+  "applicationId": "be.yvandebrouwer.notulistmobile",
+  "version": "1.1.1",
+  "build": 18,
+  "certificateSha256": "FD3653946C75D1B1E97E23C7F1D99F2160F1506F5264A7954A96855A7317B2B5",
+  "apkSha256": "4410A4B5469E2B6FC0071BA92DF81BDA74C7CA852E5A999F2171B7C48907"
 }
